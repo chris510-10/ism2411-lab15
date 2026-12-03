@@ -1,3 +1,13 @@
+# 1. I think all four charts are clear because they have titles and labels that explain what the data shows. Someone looking at them should be able to understand the main findings without much explanation.
+
+# 2.
+# - Chart 1- South had the highest total revenue at $605,454.95. This was the highest of all four regions.
+# - Chart 2- December (Month 12) had the highest revenue, at 26.48% above the average monthly revenue.
+# - Chart 3- The mean order size was $409.32 while the median was $144.99. This shows that a few large orders raise the average, making the median more useful.
+
+# 3. The hardest part was getting the code to work and fixing errors. I also had trouble saving the charts in the right folder.
+
+
 
 import pandas as pd
 import matplotlib.pyplot as plt
